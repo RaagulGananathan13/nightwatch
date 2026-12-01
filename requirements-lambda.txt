@@ -1,11 +1,11 @@
 # Third-party packages in the NightWatch Lambda layer, built for linux arm64 by
 # scripts/build_layer.py. Everything is pinned, including dependencies, so every build is identical.
-pydantic==2.14.1
-pydantic-core==2.50.1
+pydantic==2.14.4
+pydantic-core==2.50.5
 annotated-types==0.8.0
 typing-extensions==4.16.0
-typing-inspection==0.4.4
-PyYAML==6.0.3
+typing-inspection==0.4.5
+PyYAML==6.0.4
 PyNaCl==1.6.2
 cffi==2.1.1
 pycparser==3.12
